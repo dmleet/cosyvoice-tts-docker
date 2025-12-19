@@ -1,0 +1,32 @@
+CosyVoice Docker TTS Server
+Copyright 2025
+
+This project provides Docker-based infrastructure and a FastAPI server
+for running CosyVoice text-to-speech models.
+
+This repository contains orchestration and server code only.
+It does NOT distribute pretrained model weights.
+
+This project incorporates and depends on the following open-source software:
+
+- CosyVoice
+  https://github.com/FunAudioLLM/CosyVoice
+  Licensed under the Apache License, Version 2.0
+
+- PyTorch
+  https://pytorch.org/
+  Licensed under a BSD-style license
+
+- Hugging Face Transformers, Diffusers, and Hub
+  https://huggingface.co/
+  Licensed under the Apache License, Version 2.0
+
+- PyTorch Lightning
+  Licensed under the Apache License, Version 2.0
+
+- Additional dependencies including librosa, numba, torchaudio,
+  and other Python packages under permissive open-source licenses.
+
+Model weights are downloaded at runtime by the user.
+Users are responsible for complying with the license terms
+associated with any models they choose to download and run.

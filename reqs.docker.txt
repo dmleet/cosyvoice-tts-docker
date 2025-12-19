@@ -1,0 +1,89 @@
+# ============================================================================
+# CosyVoice3 TTS Docker Requirements
+#
+# Python dependencies for CosyVoice3 text-to-speech FastAPI server.
+# Organized by functional category with alphabetical sorting within groups.
+# ============================================================================
+
+# ============================================================================
+# Core Web Framework & API
+# ============================================================================
+# FastAPI web framework and ASGI server for REST API endpoints
+
+fastapi==0.115.6
+uvicorn[standard]==0.30.0
+
+# ============================================================================
+# Audio Processing & I/O
+# ============================================================================
+# Libraries for audio file reading, writing, and signal processing
+
+librosa==0.10.2
+numpy==1.26.4
+pyworld==0.3.4
+soundfile==0.12.1
+
+# ============================================================================
+# Machine Learning & AI Frameworks
+# ============================================================================
+# PyTorch ecosystem and ML model dependencies
+
+conformer==0.3.2
+diffusers==0.29.0
+lightning==2.2.4
+torchcodec==0.8.*
+x-transformers==2.11.24
+
+# ============================================================================
+# Model Management & Download
+# ============================================================================
+# Libraries for downloading and managing HuggingFace and other ML models
+
+gdown==5.1.0
+huggingface_hub>=0.20.0
+modelscope==1.20.0
+wget==3.2
+
+# ============================================================================
+# Configuration & Data Processing
+# ============================================================================
+# Configuration management and data handling libraries
+
+hydra-core==1.3.2
+HyperPyYAML==1.2.2
+omegaconf==2.3.0
+pyarrow==18.1.0
+transformers==4.51.3
+
+# ============================================================================
+# Text Processing & NLP
+# ============================================================================
+# Text normalization, tokenization, and processing utilities
+
+inflect==7.3.1
+tiktoken
+wetext==0.0.4
+
+# ============================================================================
+# Utilities & Visualization
+# ============================================================================
+# General utilities, graph processing, and visualization tools
+
+matplotlib==3.7.5
+networkx==3.1
+rich==13.7.1
+
+# ============================================================================
+# Optional Dependencies
+# ============================================================================
+# Required by some code paths but may not be used in all scenarios
+
+onnxruntime
+openai-whisper
+
+# ============================================================================
+# Notes
+# ============================================================================
+# - torch, torchvision, torchaudio: Provided by base PyTorch Docker image
+# - Excluded dependencies: gradio, tensorboard, deepspeed, tensorrt
+# - No training or demo dependencies included (runtime only)
